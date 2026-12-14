@@ -22,5 +22,5 @@ inThisBuild(
 
 libraryDependencies ++= Seq(
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
-  "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
 )
